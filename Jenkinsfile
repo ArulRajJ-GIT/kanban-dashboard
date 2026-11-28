@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "<YOUR-DOCKERHUB-USERNAME>/kanban-dashboard"
+        DOCKER_IMAGE = "arulseba1993/kanban-dashboard"
         CONTAINER_NAME = "kanban-app"
         APP_PORT = "8081"
         IMAGE_TAG = "${BUILD_NUMBER}"
